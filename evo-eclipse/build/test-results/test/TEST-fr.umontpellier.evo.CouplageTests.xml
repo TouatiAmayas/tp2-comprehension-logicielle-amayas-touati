@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="fr.umontpellier.evo.CouplageTests" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-10-28T21:29:36" hostname="AMAYAS" time="0.021">
+  <properties/>
+  <testcase name="testExample()" classname="fr.umontpellier.evo.CouplageTests" time="0.015"/>
+  <testcase name="generateGraph()" classname="fr.umontpellier.evo.CouplageTests" time="0.004"/>
+  <system-out><![CDATA[{[B, A]=2}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,20 @@
+[
+  {
+    "name" : "fr.umontpellier.evo.EvoCommand",
+    "allDeclaredConstructors" : true,
+    "allPublicConstructors" : true,
+    "allDeclaredMethods" : true,
+    "allPublicMethods" : true,
+    "methods" : [
+      { "name" : "clusterize", "parameterTypes" : ["java.lang.Integer", "java.nio.file.Path"] },
+      { "name" : "couplage", "parameterTypes" : ["java.nio.file.Path"] }
+    ]
+  },
+  {
+    "name" : "java.lang.Integer",
+    "allDeclaredConstructors" : true,
+    "allPublicConstructors" : true,
+    "allDeclaredMethods" : true,
+    "allPublicMethods" : true
+  }
+]

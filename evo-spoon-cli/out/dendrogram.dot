@@ -1,0 +1,8 @@
+digraph dendrogram {
+  node [shape=box];
+  n0 [label="void (1)"];
+  n1 [label="Start (1)"];
+  n2 [label="void, Start (2)"];
+  n2 -> n0 [label="1,0000"];
+  n2 -> n1 [label="1,0000"];
+}

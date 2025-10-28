@@ -1,0 +1,5 @@
+graph coupling {
+  overlap=false;
+  splines=true;
+  "void" -- "Start" [label="1,0000", penwidth=9,00];
+}

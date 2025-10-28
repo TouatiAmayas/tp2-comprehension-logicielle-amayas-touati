@@ -1,0 +1,3 @@
+-EclipseSourceParser.accept [accept, result]
+mEclipseSourceParser.EclipseSourceParser [newParser, setKind, setSource, toCharArray, readString, createAST]
+{[B, A]=2}
